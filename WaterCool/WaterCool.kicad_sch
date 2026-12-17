@@ -10061,7 +10061,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MC34063AD"
+		(property "Value" "MC34063ADG"
 			(at 34.798 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10162,7 +10162,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRLB3813PBF"
+		(property "Value" "CSD17306Q5A"
 			(at 63.5 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
